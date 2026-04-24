@@ -1,7 +1,11 @@
 #include <iostream>
 using namespace std;
 
+<<<<<<< HEAD
+int divide(int, int);
+=======
 int add(int, int);
+>>>>>>> 73caa71ceb882304f00c79efe043a5f9d20b0bfe
 
 int main()
 {
