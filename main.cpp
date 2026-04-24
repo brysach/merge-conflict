@@ -2,6 +2,8 @@
 using namespace std;
 
 int add(int, int);
+int division(int, int);
+int subtraction(int, int);
 
 int main()
 {
@@ -9,6 +11,8 @@ int main()
     int b = 2;
 
     cout << add(a, b);
+    cout << division(a, b);
+    cout << subtraction(a, b);
 
     return 0;
 }
@@ -16,4 +20,13 @@ int main()
 int add(int a, int b)
 {
     return a + b;
+}
+int division(int a, int b)
+{
+    return a / b;
+}
+
+int subtraction(int a, int b)
+{
+    return a - b;
 }
